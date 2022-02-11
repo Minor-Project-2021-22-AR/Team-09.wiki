@@ -12,9 +12,7 @@
 |It should be safe to use by the students and teachers.                                    |Safe to use |Safety-Direct safety system |
 |It should be very easy to maintain and parts should be easily replaceable by 3D printing. |Easy to maintain |Maintenance  |
 |Students should be able to assemble and disassemble it several times. |Easy to assemble and disassemble, multiple times |Assembly; Ergonomics|
-|Students should be able to identify components, interfaces, and modules or subsystems easily. |Easy to identify individual components, subsystems etc
-***
- |Ergonomics |
+|Students should be able to identify components, interfaces, and modules or subsystems easily. |Easy to identify individual components, subsystems etc |Ergonomics |
 |Students should be able to program and reprogram them easily. |Easy to program and reprogram |Ergonomics |
 |Hardware should be easily accessible to the Users. |Easily replaceable parts |Maintainance |
 |Should easily carry a person of average weight = 80 kg and average height = 5’ 8 |Load Capacity = 80Kg, avg height = 5’8 |Forces |
