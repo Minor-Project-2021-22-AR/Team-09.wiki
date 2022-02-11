@@ -5,9 +5,9 @@
 |The product should be easily usable by students to learn Mechatronics System Design |Easy to use and learn MSD |Operations (Special Uses) |
 |The product should be easily usable by teachers to teach Mechatronics System Design.|Easy to teach |Operations (Special Uses) |
 |The product should be aesthetically pleasing. |Aesthetically Pleasing |Ergonomics |
-|The product should take electricity input from a battery for Segway clone and 2 wheeled balancing robot and 230 VAC wall outlet for other robots. |Battery-powered |Energy (Supply) |
+|The product should take electricity input from a battery for Segway clone and 2 wheeled balancing robot and 230 VAC wall outlet for other robots. |Battery-Powered System |Energy (Supply) |
 |The product should be made of lightweight and durable materials. |Use of Lightweight and Durable products for manufacturing. |Material; Force-Weight |
-|The product should be cost-effective and easily available. |Cost-effective and easily Available |Costs-Investment and Depreciation |
+|The product should be cost-effective and easily available. |Low cost Product built with locally available Components and Materials. |Costs-Investment and Depreciation |
 |The product should be durable and have a good life. |Durable |Maintenance |
 |It should be safe to use by the students and teachers. |Safe to use |Safety-Direct safety system |
 |It should be very easy to maintain and parts should be easily replaceable by 3D printing. |Easy to maintain |Maintenance  |
