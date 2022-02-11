@@ -12,17 +12,19 @@
 |It should be safe to use by the students and teachers.                                    |Safe to use |Safety-Direct safety system |
 |It should be very easy to maintain and parts should be easily replaceable by 3D printing. |Easy to maintain |Maintenance  |
 |Students should be able to assemble and disassemble it several times. |Easy to assemble and disassemble, multiple times |Assembly; Ergonomics|
-| Students should be able to identify components, interfaces, and modules or subsystems easily. |Easy to identify individual components, subsystem, etc |Ergonomics |
+|Students should be able to identify components, interfaces, and modules or subsystems easily. |Easy to identify individual components, subsystems etc
+***
+ |Ergonomics |
 |Students should be able to program and reprogram them easily. |Easy to program and reprogram |Ergonomics |
 |Hardware should be easily accessible to the Users. |Easily replaceable parts |Maintainance |
-|Should easily carry a person of average weight = 80 kg and average height = 5’ 8 |Carry a person of avg weight 80kg, and avg height = 5’8 |Forces |
-|The battery should last for at least 2 years |Battery performance life more than 2 years |Energy |
-|Once charged the Segway should run continuously for at least 60 min. |The interval between each charge more than 60mins |Energy |
-|Should be able to easily move uphill with a gradient of 5 deg. |Easy uphill movement (gradient = 5deg) |Kinematics |
+|Should easily carry a person of average weight = 80 kg and average height = 5’ 8 |Load Capacity = 80Kg, avg height = 5’8 |Forces |
+|The battery should last for at least 2 years |Durable and Safe Long-lasting Battery Backup |Energy |
+|Once charged the Segway should run continuously for at least 60 min. |Single Charge Battery Backup = 60 Mins |Energy |
+|Should be able to easily move uphill with a gradient of 5 deg. |Vehicle Up Hill movement Capability with minimum 5 deg Gradient, |Kinematics |
 |Should be easy to park. |Easy to park |Kinematics; Signals|
 |Should indicate when the battery charge is low. |Feature to indicate low battery power |Signals |
 |Should be easy to learn and control. |Easy to learn and control |Ergonomics |
 |Maximum speed should not exceed 15 kmph. |Maximum speed less than 15kmph |Kinematics |
 |Should start and stop smoothly.  |Smooth Start/Stop |Kinematics; Forces |
-|Should be able to warn pedestrians.|Feature to warn Pedestrians |Signals; Safety |
+|Should be able to warn pedestrians.|Pedetrian or obstacle detection and warning system |Signals; Safety |
 |Should be modular. |Modular |Assembly |
