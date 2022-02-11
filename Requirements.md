@@ -18,7 +18,7 @@
 |Should easily carry a person of average weight = 80 kg and average height = 5’ 8 |Load Capacity = 80Kg, avg height = 5’8 |Forces |
 |The battery should last for at least 2 years |Durable and Safe Long-lasting Battery Backup |Energy |
 |Once charged the Segway should run continuously for at least 60 min. |Single Charge Battery Backup = 60 Mins |Energy |
-|Should be able to easily move uphill with a gradient of 5 deg. |Vehicle Up Hill movement Capability with minimum 5 deg Gradient, |Kinematics |
+|Should be able to easily move uphill with a gradient of 5 deg. |Vehicle Up Hill movement Capability with minimum 5 deg Gradient |Kinematics |
 |Should be easy to park. |Easy to park |Kinematics; Signals|
 |Should indicate when the battery charge is low. |Feature to indicate low battery power |Signals |
 |Should be easy to learn and control. |Easy to learn and control |Ergonomics |
