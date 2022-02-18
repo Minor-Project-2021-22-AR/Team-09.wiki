@@ -1,7 +1,7 @@
 # Welcome to the Team-09 wiki!
 
 ## **Problem Statement: Segway Clone**
-
+The overall function is to transport a person over a certain distance using a 2 wheeled, self-balancing, battery-powered electric vehicle.
 ***
 
 ## Team Members:
