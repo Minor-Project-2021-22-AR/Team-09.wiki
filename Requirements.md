@@ -1,6 +1,6 @@
 # Requirements
 
-|Requirements (Product should be/have…) |Category |
+|Requirements|Category |
 | -- | -- |
 |Easy to use and learn MSD |Operations (Special Uses) |
 |Easy to teach |Operations (Special Uses) |
