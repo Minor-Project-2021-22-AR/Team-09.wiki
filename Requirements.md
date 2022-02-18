@@ -24,5 +24,5 @@
 |Easy to learn and control |Ergonomics |
 |Maximum speed less than 15kmph |Kinematics |
 |Smooth Start/Stop |Kinematics; Forces |
-|Signals; Safety |
+|Smooth Start and Stop.|Signals; Safety |
 |Modular |Assembly |
